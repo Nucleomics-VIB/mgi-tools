@@ -1,3 +1,5 @@
+> **⚠️ Legacy — this repository is no longer maintained.** The code stays available as it is, with no updates or fixes. Send questions to [nucleomics.bioinformatics@vib.be](mailto:nucleomics.bioinformatics@vib.be).
+
 **MGI_mergeStats4.R**: a custom **R** script to merge results from 4-Lanes of MGI demultiplexing and plot the sample distribution of the merged data
 
 <hr>

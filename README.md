@@ -1,3 +1,5 @@
+> **⚠️ Legacy — this repository is no longer maintained.** The code stays available as it is, with no updates or fixes. Send questions to [nucleomics.bioinformatics@vib.be](mailto:nucleomics.bioinformatics@vib.be).
+
 # MGI-tools
 [(Nucleomics-VIB)](https://github.com/Nucleomics-VIB)
 ![mgi-tools](pictures/MGI.png) - MGI-Tools
