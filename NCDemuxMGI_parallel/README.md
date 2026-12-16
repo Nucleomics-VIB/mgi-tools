@@ -1,3 +1,5 @@
+> **⚠️ Legacy — this repository is no longer maintained.** The code stays available as it is, with no updates or fixes. Send questions to [nucleomics.bioinformatics@vib.be](mailto:nucleomics.bioinformatics@vib.be).
+
 **NCDemuxMGI_parallel.sh**: a custom script to run the MGI off-device demultiplexer in parallel for 4 Lanes
 
 <hr>
