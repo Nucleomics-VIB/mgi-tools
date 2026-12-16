@@ -1,0 +1,10 @@
+version: 1
+verdicts:
+  - rule: "SC1087"
+    path: "NCDemuxMGI_parallel/shared/custom_functions.sh"
+    places: 1
+    reason: "Intended: the shell expands the name and a literal bracket follows in a sed expression, and it works as written."
+  - rule: "SC2148"
+    path: "SplitBarcode-fork/test/tutorial.sh"
+    places: 1
+    reason: "Example command list from the upstream SplitBarcode fork test folder, run by hand with bash, not an installed script."

@@ -14,9 +14,10 @@
 # gnu parallel
 #
 # Stéphane Plaisance - VIB-Nucleomics Core - 2023-02-09 v1.00
+# v1.01 2026-12-16: remove a Perl line ($|=1) that bash cannot run
 # visit our Git: https://github.com/Nucleomics-VIB
 
-version="1.00, 2023_02_09"
+version="1.01, 2026_12_16"
 
 usage='# Usage: SplitDualBarcodes_all_NC.sh
 # -b <path to sample + barcode(s) list file> (required)
@@ -45,9 +46,6 @@ while getopts "b:f:i:o:e:c:rc:t:h" opt; do
     *)  echo "this command requires arguments, try -h" >&2; exit 1 ;;
   esac
 done
-
-# disable buffering to get output during long process (loop)
-$|=1;
 
 # test input are provided and present
 # check if required arguments were provided
